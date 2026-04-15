@@ -17,12 +17,23 @@ A full-stack secure communication system with end-to-end encryption for file tra
 - Database: SQLite
 - Security: Cryptography library
 
-## Status
- Currently in development  
-Core backend and frontend structure implemented.
 
+## Development Status
 
-## Future Improvements
+This project is currently under active development.
+
+### Completed
+- Backend API (Flask)
+- Database design (SQLite)
+- Authentication system
+- File upload structure
+- Messaging API
+
+### In Progress
+- End-to-end encryption integration
+- Frontend UI improvements
+- Real-time messaging enhancements
+
+### Planned
 - Two-factor authentication
-- UI enhancements
 - Deployment (Docker / Cloud)
