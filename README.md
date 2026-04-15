@@ -1,6 +1,5 @@
 # secure-communication-platform
 
-#  Secure Communication Platform
 
 A full-stack secure communication system with end-to-end encryption for file transfer and messaging.
 
