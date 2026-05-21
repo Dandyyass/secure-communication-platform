@@ -67,7 +67,8 @@ The system is designed to simulate how modern secure platforms protect user data
 
 ## 📸 Screenshots
 
-<img width="1486" height="736" alt="demo" src="https://github.com/user-attachments/assets/dc806c19-e1aa-4d78-9f5d-efd30c10417d" />
+<<img width="1133" height="775" alt="image" src="https://github.com/user-attachments/assets/86c2c0f5-5660-4013-be94-e61a61050985" />
+ />
 
 
 
