@@ -79,22 +79,21 @@ The system is designed to simulate how modern secure platforms protect user data
 ##  Project Structure
 
 ```
-secure-communication-platform/
-│
-├── backend/
+Secure Communication Platform
+├── Backend
+│   ├── server.py
 │   ├── api_server.py
 │   ├── database.py
-│   └── requirements.txt
+│   └── uploads/
 │
-├── frontend/
-│   ├── index.html
-│   ├── css/
-│   └── js/
-│
-├── docs/
-│   └── screenshots/
-│
-└── README.md
+└── Frontend
+    ├── index.html
+    └── JavaScript Modules
+        ├── app.js
+        ├── crypto.js
+        ├── upload.js
+        └── messaging.js
+
 ```
 
 
